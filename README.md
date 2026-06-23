@@ -44,3 +44,28 @@ Every loop is rendered through a real DSP chain:
 ---
 
 ⚡ Made by [EVEZ](https://github.com/EvezArt/evez-os) · $0 synthesis · [evez-os.ai](https://evez-os.ai)
+
+## 🔥 404 BREAKCORE — Full Pack (50 TRACKS)
+
+The flagship. 200 BPM. 50 unique tracks. Maximum aggression.
+
+Every track is different — 7 drum pattern variants cycle through:
+- Standard kick/snare, four-on-floor, syncopated, offbeat, rapid fire, swing, full assault
+- Breakcore hi-hats with 32nd note chaos and amen-like probability
+- FM distorted bass with sub layers, lowering per variant
+- Dark atmosphere pads with filter sweeps
+- **Glitch layer** — bit-crushed digital errors, the 404 character
+- Open/closed hat variations with stereo spread
+- Snare ghost notes and rimshot ring
+
+**50 stereo WAVs. 9.6 seconds each. 200 BPM. 81MB.**
+
+### Synthesis Stack
+- **Kick:** 7 characters (tight punch / deep thump / click attack), pitch envelope, transient, saturation, compression
+- **Snare:** Body + noise + crack + ring, HP filtered, compressed, ghost notes
+- **Hats:** 6-frequency metallic (5.5-16.2KHz), 32nd note patterns, stereo spread, open/closed
+- **Bass:** FM wobble + 3rd harmonic + sub layer, distortion, LP, compression, 4 patterns
+- **Atmosphere:** Dark chords (E2-Am / D2-Gm / B1-Em / A1-Dm), LFO, filter sweep
+- **Glitch:** Bit-crushed (4-8 bit) digital noise, random pitch, stereo scatter
+- **Master:** Reverb → Compression → Soft-clip limiting → Normalize
+
